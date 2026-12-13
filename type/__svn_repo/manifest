@@ -29,7 +29,7 @@ then
 			__package_pkgsrc subversion-base
 			;;
 		(openwrt)
-			__package_opkg subversion-server
+			__package subversion-server
 			;;
 		(*)
 			# default (checked on alpine, archlinux, debian, devuan, fedora,
